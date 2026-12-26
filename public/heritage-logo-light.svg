@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-labelledby="title desc">
+  <title id="title">Heritage Apartments</title>
+  <desc id="desc">Heritage Apartments house mark and wordmark</desc>
+  <rect width="64" height="64" rx="12" fill="#f4efe5"/>
+  <path d="M13 31.5 32 15l19 16.5" fill="none" stroke="#17382f" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M19 30v21h26V30M27 51V38h10v13" fill="none" stroke="#17382f" stroke-width="4" stroke-linejoin="miter"/>
+  <path d="M32 21v13M21 27h22" fill="none" stroke="#c9a76a" stroke-width="2"/>
+  <text x="78" y="36" fill="#f4efe5" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">Heritage</text>
+  <text x="79" y="56" fill="#f4efe5" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic">Apartments</text>
+</svg>
