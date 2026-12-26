@@ -1,13 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <text
-    x="50%"
-    y="50%"
-    font-family="Georgia, 'Times New Roman', serif"
-    font-size="18"
-    font-weight="bold"
-    fill="#000000"
-    text-anchor="middle"
-    dominant-baseline="middle"
-    letter-spacing="-0.5"
-  >HA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#17382f"/>
+  <path d="M13 31.5 32 15l19 16.5" fill="none" stroke="#f4efe5" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M19 30v21h26V30M27 51V38h10v13" fill="none" stroke="#f4efe5" stroke-width="4" stroke-linejoin="miter"/>
+  <path d="M32 21v13M21 27h22" fill="none" stroke="#c9a76a" stroke-width="2"/>
 </svg>

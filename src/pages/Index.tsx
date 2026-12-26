@@ -66,7 +66,13 @@ const Index = () => {
       <header className="absolute top-0 left-0 right-0 z-20">
         <div className="container-narrow flex items-center justify-between py-6">
           <a href="#" className="font-serif text-xl text-primary-foreground tracking-tight">
-            Heritage <span className="italic font-light">Apartments</span>
+            <img
+              src="/heritage-logo-light.svg"
+              alt="Heritage Apartments"
+              width={240}
+              height={64}
+              className="h-12 w-auto"
+            />
           </a>
           <nav className="hidden md:flex items-center gap-8 text-sm text-primary-foreground/90">
             <a href="#about" className="hover:text-primary-foreground transition-colors">About</a>
