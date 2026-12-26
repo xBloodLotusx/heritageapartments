@@ -1,0 +1,14 @@
+{
+  "name": "Heritage Apartments",
+  "short_name": "Heritage",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#17382f",
+  "background_color": "#f4efe5",
+  "display": "standalone"
+}
